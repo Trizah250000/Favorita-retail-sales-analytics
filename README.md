@@ -177,9 +177,6 @@ favorita-retail-sales-analytics/
 │   ├── 03_Sales_Performance_Analysis.sql
 │   └── 04_Business_Insights.sql
 │
-├── dashboard/
-│   └── Favorita_Retail_Sales_Analytics.pbix
-│
 ├── reports/
 │   ├── executive_overview.png
 │   ├── product_performance.png
