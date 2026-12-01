@@ -212,6 +212,6 @@ Through historical sales analysis, product and store comparisons, promotional an
 ## Author
 
 **Trizah Alma**  
-BSc Data Science & Analytics | USIU-Africa
+
 
 [GitHub Profile](https://github.com/Trizah250000) | [Project Repository](https://github.com/Trizah250000/Favorita-retail-sales-analytics)
